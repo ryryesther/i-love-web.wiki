@@ -9,3 +9,9 @@ Vandaag hebben wij uitleg gekregen over hoe je nou precies een breakdown schets 
 * Wat is het nut van een breakdown schets?
 * Waar moet je op letten als je een schets maakt?
 * Wat kan absoluut niet in een breakdown schets?
+
+Woensdag 16 oktober 2024 
+
+## wcag audit+ user experience html
+
+Vandaag hebben wij een workshop user experience gedaan , waarbij wij met ux allemaal dingen moesten uit proberen.
