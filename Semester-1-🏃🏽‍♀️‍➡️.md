@@ -15,3 +15,13 @@ Woensdag 16 oktober 2024
 ## wcag audit+ user experience html
 
 Vandaag hebben wij een workshop user experience gedaan , waarbij wij met ux allemaal dingen moesten uit proberen.
+
+Vrijdag 18 Oktober
+
+## Code review 
+
+Vandaag hebben we een code review bij elkaar uitgevoerd aan de hand van een checklist die ons is gegeven van de docenten. In duo's hebben wij bij andere duo's hun html nagekeken.
+
+dit is de uitbreiding van onze lijst
+
+-
