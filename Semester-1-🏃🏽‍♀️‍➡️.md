@@ -25,3 +25,15 @@ Vandaag hebben we een code review bij elkaar uitgevoerd aan de hand van een chec
 dit is de uitbreiding van onze lijst
 
 -
+
+21 oktober
+## kleuren contrasten
+
+-Wat heb ik vandaag gedaan
+Vandaag heb ik een analyse gemaakt over de kleur contrasten van mij pagina, daarnaast heb ik ook geleerd hoeveel factoren er komen meekijken als het gaat om zicht en websites.
+
+Dit zijn een paar vindingen van mijn analyse:
+
+https://github.com/ryryesther/all-human-accessible-website/issues/10
+https://github.com/ryryesther/all-human-accessible-website/issues/9
+
