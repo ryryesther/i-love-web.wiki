@@ -12,6 +12,8 @@ Vandaag hebben wij uitleg gekregen over hoe je nou precies een breakdown schets 
 
 Woensdag 16 oktober 2024 
 
+
+
 ## wcag audit+ user experience html
 
 Vandaag hebben wij een workshop user experience gedaan , waarbij wij met ux allemaal dingen moesten uit proberen.
@@ -36,4 +38,15 @@ Dit zijn een paar vindingen van mijn analyse:
 
 https://github.com/ryryesther/all-human-accessible-website/issues/10
 https://github.com/ryryesther/all-human-accessible-website/issues/9
+
+Woensdag 23 Oktober
+
+Ik heb vandaag geleerd hoe je met tabs ook jezelf kan navigeren door een website met bijvoorbeeld
+- command,shift,tad= opened een nieuwe pagina
+- command,space=kan je zoeken binnen je laptop
+- shift, tab= ga je terug via de tabs
+
+Ik ben wat overzichterlijker te werk gegaan met me read me , meer hoofdstukken inplaats van een lap tekst en veel minder onnodige info.
+
+Ik ga ervoor zorgen dat mijn schermdelen het doet.
 
