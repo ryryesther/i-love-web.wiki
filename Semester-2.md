@@ -14,3 +14,12 @@ Dat gaan wij via teams doen aangezien iedereen dat toch al regelmatig gebruikt l
 
 schrijf 3 dingen die we hebben geleerd
 schrjf wat je nu gaat doen.
+
+20-11-2024
+
+schrijf 3 dingen die je heb geleerd hebt over HTML,
+en link naar goede bronnen
+
+beschrijf 3 dingen die je hebt geleerd over css, en link naar goede bronnen
+
+beschrijf voor beide onderwerpen iets dat je kunt gebruiken en gaat toepassen in de leertaak.
